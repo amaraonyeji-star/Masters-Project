@@ -1,0 +1,27 @@
+# =============================================================================
+# INSTALLATION INSTRUCTIONS (Python 3.13 compatible)
+# =============================================================================
+#
+# Step 1 — Install librosa WITHOUT numba (avoids llvmlite/LLVM build errors):
+#   pip3 install librosa --no-deps
+#   pip3 install audioread decorator lazy-loader msgpack packaging pooch scipy soundfile soxr typing-extensions
+#
+# Step 2 — Install everything else in this file:
+#   pip3 install -r requirements.txt
+#
+# Step 3 — Install PyTorch (not on standard PyPI, must use their server):
+#   pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#
+# =============================================================================
+
+# ── Machine Learning (Classical) ──────────────────────────────────────────────
+scikit-learn>=1.6.0    # SVM, Random Forest, GridSearchCV, StandardScaler
+joblib>=1.4.0          # Model serialization (saving/loading)
+
+# ── Data & Numerics ───────────────────────────────────────────────────────────
+numpy>=2.0.0           # Array operations (you already have 2.5.1 installed)
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+matplotlib>=3.9.0      # Plotting training curves and confusion matrices
+seaborn>=0.13.0        # Enhanced statistical plots
+gradio>=4.0.0          # Browser UI for real-time testing and inference comparison
